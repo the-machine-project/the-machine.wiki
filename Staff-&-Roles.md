@@ -1,6 +1,6 @@
-| Member | Project Role |
-| ------------- | ------------- |
-| Xalaxis | Server hosting, general technical advice |
-| Deviant_Interface | UI and general art design |
-| KodBilenAdam | Front-end development (Web interface) - Back-end development |
-| Devloop0 | General development |
+| Member | Project Role | Timezone |
+| ------------- | ------------- | ------------- |
+| Xalaxis | Server hosting, general technical advice | UTC |
+| Deviant_Interface | UI and general art design | UTC-6
+| KodBilenAdam | Front-end development (Web interface) - Back-end development | UTC+3 |
+| Devloop0 | General development | UTC-7 |
