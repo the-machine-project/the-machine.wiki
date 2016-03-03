@@ -1,7 +1,6 @@
 | Member | Current Project Role | Timezone |
 | ------------- | ------------- | ------------- |
-| Xalaxis | General Server provision and tech advice| UTC |
-| Deviant_Interface | UI and general art design | UTC-6
-| KodBilenAdam | Front-end development (Web interface) | UTC+3 |
-| Devloop0 | Front-end development (Windows client) & Back-end development| UTC-7 |
-| Watson652 | General development | UTC-5 |
+| KodBilenAdam | Project Leader & Programmer) | UTC+3 |
+| Devloop0 | Programmer | UTC-7 |
+| Deviant_Interface | UI Contributor & Community Director| UTC-6
+| Xalaxis | Github Demon & General Support| UTC |
